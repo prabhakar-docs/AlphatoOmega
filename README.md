@@ -1,0 +1,2 @@
+# AlphatoOmega
+AI journy
